@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Product Photography",
+  "description": "An application that uses Gemini to remove the background from a product image and replace it with a professionally generated background based on a user's description, creating a high-quality product shot.",
+  "requestFramePermissions": []
+}
